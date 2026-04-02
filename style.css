@@ -1,0 +1,35 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 1px;
+    
+}
+header {
+    background-image: url('https://www.giardiniblog.it/wp-content/uploads/2018/11/siti-viaggi.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position : center;
+    
+    /* background-attachment: fixed; */
+    color: #0099ff;
+    padding: 200px 0;
+    text-align: center;
+    
+    height: 200%;
+     
+}
+nav {
+    background-color: #00c3ff6b;
+    display: flex;
+    text-align: center;
+    /* justify-content: center; */
+    flex-direction: column;
+    height;
+}
+ul {
+    display: flex;
+    justify-content: space-between;
+margin-right: 50px;
+}
+
