@@ -33,3 +33,55 @@ ul {
 margin-right: 50px;
 }
 
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #333;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+}
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 70px;
+    z-index: 9999;
+    cursor: pointer;
+}
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.back-to-top {
+    animation: pulse 1.5s infinite;
+}
+@media (max-width: 600px) {
+    .back-to-top {
+        width: 40px;
+        bottom: 15px;
+        right: 15px;
+    }
+}
